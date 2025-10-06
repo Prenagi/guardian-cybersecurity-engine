@@ -2,7 +2,7 @@
 
 **Advanced Network Protection through Biblical Wisdom & Sacred Mathematics**
 
-> *"The fear of the LORD is the beginning of wisdom"* - Proverbs 9:10
+> *"The fear of Jehovah is the beginning of wisdom, and knowledge of the Most Holy One is understanding"* - Proverbs 9:10
 
 ---
 
@@ -290,10 +290,10 @@ python quick_test.py          # Linux/macOS users
 
 ## 📞 **Connect & Contribute**
 
-- **🐛 Report Issues**: [GitHub Issues](https://github.com/your-username/guardian-cybersecurity-engine/issues)
-- **💡 Feature Requests**: [GitHub Discussions](https://github.com/your-username/guardian-cybersecurity-engine/discussions)
+- **🐛 Report Issues**: [GitHub Issues](https://github.com/BruinGrowly/guardian-cybersecurity-engine/issues)
+- **💡 Feature Requests**: [GitHub Discussions](https://github.com/BruinGrowly/guardian-cybersecurity-engine/discussions)
 - **🤝 Contributing**: [CONTRIBUTING.md](CONTRIBUTING.md)
-- **📧 Contact**: [guardian@example.com](mailto:guardian@example.com)
+- **📧 Contact**: [bruinnecessities@gmail.com](mailto:bruinnecessities@gmail.com)
 
 ---
 
@@ -302,9 +302,7 @@ python quick_test.py          # Linux/macOS users
 The Guardian Cybersecurity Engine is more than just a security tool—it's a **testament to the timeless wisdom** found in biblical principles applied to modern challenges. Whether you're a:
 
 - **🔒 Security Professional** seeking innovative approaches
-- **📚 Theologian** interested in practical applications
 - **🎓 Educator** teaching ethical technology
-- **⛪ Religious Leader** protecting digital ministry
 - **🏠 Home User** securing family digital life
 
 **You're welcome here!**
@@ -313,7 +311,7 @@ Together, we're building **digital protection with divine wisdom**—where cutti
 
 ---
 
-> *"The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is understanding."* - Proverbs 9:10
+> *"The fear of Jehovah is the beginning of wisdom, and knowledge of the Most Holy One is understanding."* - Proverbs 9:10
 
 ---
 
@@ -322,5 +320,3 @@ Together, we're building **digital protection with divine wisdom**—where cutti
 *Built for Jehovah's Glory • Serving All Humanity* 🌍
 
 ---
-
-**⭐ Star this repository if you believe in combining faith with technology!** ⭐
