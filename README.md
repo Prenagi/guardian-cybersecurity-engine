@@ -70,21 +70,21 @@ Malicious activities inherently lack biblical virtue, therefore they will consis
 ### Core Biblical Framework
 
 #### 1. **Proverbs 4:23** - Guard Your Heart (Network)
-> *"Above all else, guard your heart, for everything you do flows from it."*
+> *"Above all the things that you guard, safeguard your heart, for out of it are the sources of life."*
 - Monitor all network traffic as diligently as guarding one's heart
 - Prevent spiritual (malicious) corruption at the source
 
 #### 2. **Ephesians 6:11** - Full Armor of God
-> *"Put on the full armor of God, so that you can take your stand against the devil's schemes."*
+> *"Put on the complete suit of armor from God so that you may be able to stand firm against the crafty acts of the Devil."*
 - Multi-layered biblical protection (Truth, Righteousness, Gospel, Faith, Salvation, Scripture)
 
 #### 3. **1 Peter 5:8** - Be Alert and Sober-Minded
-> *"Be alert and of sober mind. Your enemy the devil prowls around like a roaring lion looking for someone to devour."*
+> *"Keep your senses, be watchful! Your adversary, the Devil, walks about like a roaring lion, seeking to devour someone."*
 - Continuous vigilance and monitoring
 - Sober biblical judgment in threat assessment
 
 #### 4. **Matthew 7:15** - Watch Out for False Prophets
-> *"Watch out for false prophets. They come to you in sheep's clothing, but inwardly they are ferocious wolves."*
+> *"Be on the watch for the false prophets who come to you in sheep’s covering, but inside they are ravenous wolves."*
 - Identify malicious activities disguised as legitimate
 
 ## 🚀 Quick Start
@@ -180,7 +180,7 @@ This project is dedicated to Jehovah's glory and maintains biblical standards in
 
 ## 🙏 Biblical Foundation
 
-**Core Scripture:** *"The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is understanding."* - Proverbs 9:10
+**Core Scripture:** *"The fear of Jehovah is the beginning of wisdom, and knowledge of the Most Holy One is understanding."* - Proverbs 9:10
 
 **Mission Approach:** Apply biblical wisdom to network security, using sacred mathematics to distinguish between righteous and malicious digital behavior.
 
