@@ -253,8 +253,8 @@ The Semantic Substrate Engine recognizes that **true wisdom comes from the Divin
 
 Our approach is founded on these key biblical truths:
 
-1. **Wisdom Foundation** - *"The fear of the LORD is the beginning of wisdom"* (Proverbs 9:10)
-2. **Universal Applicability** - *"All Scripture is God-breathed and useful"* (2 Timothy 3:16)
+1. **Wisdom Foundation** - *"The fear of Jehovah is the beginning of wisdom"* (Proverbs 9:10)
+2. **Universal Applicability** - *"All Scripture is inspired of God and beneficial"* (2 Timothy 3:16)
 3. **Moral Absolutes** - *"Woe to those who call evil good and good evil"* (Isaiah 5:20)
 4. **Divine Protection** - *"He will command his angels concerning you"* (Psalm 91:11)
 
