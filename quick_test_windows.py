@@ -9,7 +9,7 @@ import os
 import time
 
 # Add source to path
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 
 def test_guardian_engine():
     """Quick test of Guardian Cybersecurity Engine"""

@@ -644,7 +644,7 @@ class TestBiblicalEffectiveness(unittest.TestCase):
 def run_comprehensive_tests():
     """Run comprehensive test suite"""
     
-    print("🛡️ GUARDIAN CYBERSECURITY ENGINE - COMPREHENSIVE TEST SUITE")
+    print("GUARDIAN CYBERSECURITY ENGINE - COMPREHENSIVE TEST SUITE")
     print("=" * 60)
     
     # Create test suite
@@ -671,7 +671,7 @@ def run_comprehensive_tests():
     
     # Print summary
     print("\n" + "=" * 60)
-    print("📊 TEST SUMMARY")
+    print("TEST SUMMARY")
     print(f"Tests Run: {result.testsRun}")
     print(f"Failures: {len(result.failures)}")
     print(f"Errors: {len(result.errors)}")
@@ -688,7 +688,7 @@ def run_comprehensive_tests():
             print(f"  - {test}")
     
     if result.wasSuccessful():
-        print("\n✅ ALL TESTS PASSED - Guardian Engine is biblically ready!")
+        print("\nALL TESTS PASSED - Guardian Engine is biblically ready!")
     else:
         print("\n⚠️  SOME TESTS FAILED - Review biblical implementation")
     

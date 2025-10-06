@@ -397,8 +397,8 @@ def load_biblical_config():
     config['api_config'] = BIBLICAL_API_CONFIG
     config['dashboard_config'] = BIBLICAL_DASHBOARD_CONFIG
     config['integration_config'] = BIBLICAL_INTEGRATION_CONFIG
-    config['calendar_config'] = BIBLAYER_CALENDAR_CONFIG
-    'prayer_config': BIBLICAL_PRAYER_CONFIG
+    config['calendar_config'] = BIBLICAL_CALENDAR_CONFIG
+    config['prayer_config'] = BIBLICAL_PRAYER_CONFIG
     config['test_config'] = BIBLICAL_TESTING_CONFIG
     
     return config

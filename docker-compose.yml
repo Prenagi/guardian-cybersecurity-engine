@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  guardian-engine:
+    build: .
+    container_name: guardian-cybersecurity-engine
+    network_mode: host  # Required for packet capture
+    privileged: true   # Required for network access
+    volumes:
+      - ./logs:/app/logs
+      - ./config:/app/config
+      - ./data:/app/data
+    environment:
+      - PYTHONIOENCODING=utf-8
+      - GUARDIAN_MODE=production
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+    command: ["python", "src/guardian_engine.py"]
+    
+  guardian-dashboard:
+    build: .
+    container_name: guardian-dashboard
+    ports:
+      - "8090:8090"
+    volumes:
+      - ./logs:/app/logs
+      - ./config:/app/config
+    environment:
+      - PYTHONIOENCODING=utf-8
+      - DASHBOARD_MODE=true
+      - LOG_LEVEL=INFO
+    depends_on:
+      - guardian-engine
+    restart: unless-stopped
+    command: ["python", "examples/dashboard.py"]
+    
+  guardian-api:
+    build: .
+    container_name: guardian-api
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./logs:/app/logs
+      - ./config:/app/config
+      - ./data:/app/data
+    environment:
+      - PYTHONIOENCODING=utf-8
+      - API_MODE=true
+      - LOG_LEVEL=INFO
+    depends_on:
+      - guardian-engine
+    restart: unless-stopped
+    command: ["python", "examples/api_server.py"]
+
+volumes:
+  logs:
+    driver: local
+  config:
+    driver: local
+  data:
+    driver: local
+
+networks:
+  default:
+    driver: bridge
