@@ -180,7 +180,7 @@ This project is dedicated to Jehovah's glory and maintains biblical standards in
 
 ## 🙏 Biblical Foundation
 
-**Core Scripture:** *"The fear of Jehovah is the beginning of wisdom, and knowledge of the Most Holy One is understanding."* - Proverbs 9:10
+**Core Scripture:** *"The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is understanding."* - Proverbs 9:10
 
 **Mission Approach:** Apply biblical wisdom to network security, using sacred mathematics to distinguish between righteous and malicious digital behavior.
 
