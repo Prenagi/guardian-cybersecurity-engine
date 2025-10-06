@@ -85,7 +85,7 @@ biblical_balance = minimum_coordinate / maximum_coordinate
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/guardian-cybersecurity-engine.git
+git clone https://github.com/BruinGrowly/guardian-cybersecurity-engine.git
 cd guardian-cybersecurity-engine
 
 # Install dependencies
@@ -269,7 +269,7 @@ Our approach is founded on these key biblical truths:
 
 ### **📥 Download & Install**
 ```bash
-git clone https://github.com/your-username/guardian-cybersecurity-engine.git
+git clone https://github.com/BruinGrowly/guardian-cybersecurity-engine.git
 cd guardian-cybersecurity-engine
 pip install -r requirements.txt
 ```
