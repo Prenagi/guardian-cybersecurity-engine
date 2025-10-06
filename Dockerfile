@@ -3,7 +3,7 @@
 FROM python:3.9-slim
 
 # Metadata
-LABEL maintainer="Guardian Cybersecurity Team <guardian@example.com>"
+LABEL maintainer="Guardian Cybersecurity Team <bruinnecessties@gmail.com>"
 LABEL description="Biblical cybersecurity protection through sacred mathematics"
 LABEL version="1.0.0"
 LABEL license="MIT"
