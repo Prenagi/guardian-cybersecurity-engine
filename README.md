@@ -245,7 +245,7 @@ This project is built upon the **Semantic Substrate Engine V2**, a revolutionary
 
 ### **Core Biblical Foundation**
 
-> *"For the LORD gives wisdom; from his mouth come knowledge and understanding."* - Proverbs 2:6
+> *"For Jehovah himself gives wisdom, from his mouth come knowledge and discernment"* - Proverbs 2:6
 
 The Semantic Substrate Engine recognizes that **true wisdom comes from the Divine**, and that **biblical principles provide the perfect framework** for understanding both spiritual and practical matters, including cybersecurity.
 
